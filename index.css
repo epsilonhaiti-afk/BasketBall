@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    background-color: #1B244A;
+    border-radius: 20px;
+}
+
+.cont-head {
+    display: flex;
+    justify-content: space-around;
+}
+.scores {
+    display: flex;
+    justify-content: space-around;
+}
+h3 {
+    display: flex;
+    flex: row;
+    color: white;
+    font-family: Verdana;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 40px;
+    line-height: 35.89px;
+    letter-spacing: 0%;
+    text-align: center;
+    
+}
+
+
+h4 {
+    font-family: Cursed Timer ULiL;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 90px;
+    margin-top: 80px;
+    letter-spacing: 0%;
+    text-align:center;
+    color: #F94F6D;
+}
+
+h5 {
+    font-family: Cursed Timer ULiL;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 90px;
+    margin-top: 130px;
+    margin-left: 10px;
+    line-height: 1px;
+    text-align: center;
+    color: #F94F6D;
+}
+
+
+.hmbtn {
+    font-family: Cursed Timer ULiL;
+    display: flex;
+    flex-direction: row;
+    background-color: transparent;
+    color: white;
+    margin-left: 200px;
+    margin-top: 20px;
+    
+   
+}
+.gsbtn {
+
+    vertical-align: top;
+    margin-left: 466px;
+    font-family: Cursed Timer ULiL;
+  
+}
+ .ngame {
+    margin-left: 300px;
+    padding-left: 0px;
+    color: yellow;
+ }
+ 
